@@ -6,7 +6,7 @@ Plain HTML and CSS, no build step. Edit the files and deploy.
 
 ## Hosting
 
-Firebase Hosting in the Google Cloud project **Anzy** (`project-b61cbd93-2976-452c-970`), organization The Anzy.
+Firebase Hosting site `theanzy-web` in the Google Cloud project **Anzy Platform** (`anzy-platform`), organization The Anzy (moved 2026-12-04).
 
 Deploy (signed in to Firebase as a member of The Anzy):
 
