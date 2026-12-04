@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "theanzy-web",
     "public": ".",
     "ignore": ["firebase.json", ".firebaserc", ".git/**", ".firebase/**", "README.md", "**/.DS_Store"],
     "cleanUrls": true,
