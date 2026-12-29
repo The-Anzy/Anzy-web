@@ -5,6 +5,10 @@
     "ignore": ["firebase.json", ".firebaserc", ".git/**", ".firebase/**", "README.md", "**/.DS_Store"],
     "cleanUrls": true,
     "trailingSlash": false,
+    "redirects": [
+      { "source": "/logistrip", "destination": "https://logistrip.theanzy.com/", "type": 301 },
+      { "source": "/swift-rental", "destination": "https://swiftrental.theanzy.com/", "type": 301 }
+    ],
     "rewrites": [
       { "source": "/home", "destination": "/open.html" },
       { "source": "/profile", "destination": "/open.html" },
